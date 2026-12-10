@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riya Murdeshwar | Portfolio</title>
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #5b6773;
+      --line: #d9dee3;
+      --soft: #f6f7f8;
+      --link: #145da0;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    main { width: min(900px, calc(100% - 32px)); margin: 0 auto; }
+    header {
+      padding: 52px 0 34px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1, h2, h3 { line-height: 1.2; margin: 0 0 14px; }
+    h1 { font-size: clamp(2rem, 7vw, 3.4rem); letter-spacing: -0.04em; }
+    h2 {
+      padding-top: 46px;
+      margin-top: 0;
+      font-size: clamp(1.65rem, 5vw, 2.35rem);
+      letter-spacing: -0.02em;
+      border-top: 1px solid var(--line);
+    }
+    h3 { font-size: 1.15rem; margin-top: 30px; }
+    p { margin: 0 0 16px; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; margin-bottom: 8px; }
+    .course { color: var(--muted); margin-bottom: 20px; }
+    a { color: var(--link); overflow-wrap: anywhere; }
+    .top-link { font-weight: 600; }
+    section { padding-bottom: 12px; }
+    .card {
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 20px;
+      margin: 22px 0;
+    }
+    .label { font-weight: 700; }
+    .video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--line);
+      background: #f1f3f5;
+      border-radius: 8px;
+      overflow: hidden;
+      margin: 22px 0;
+    }
+    .video iframe { width: 100%; height: 100%; border: 0; }
+    .screenshot {
+      display: block;
+      width: 100%;
+      min-height: 90px;
+      margin: 10px 0 18px;
+      padding: 18px;
+      border: 1px dashed #aab4bd;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+    .screenshot img { max-width: 100%; height: auto; display: block; }
+    footer { padding: 42px 0; color: var(--muted); font-size: .95rem; }
+    @media (max-width: 520px) {
+      main { width: min(100% - 24px, 900px); }
+      header { padding-top: 34px; }
+      h2 { padding-top: 34px; }
+      .card { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Riya Murdeshwar</h1>
+      <p class="subtitle">BUS4-118i</p>
+      <p class="top-link">LinkedIn: <a href="[type your LinkedIn link here]">[type your LinkedIn link here]</a></p>
+    </header>
+
+    <section id="fittrack-ai">
+      <h2>FitTrack AI</h2>
+      <p>Many gyms struggle to organize client information, track progress, manage sessions, and identify clients who may stop attending. FitTrack AI helps gym managers and personal trainers manage clients, monitor fitness progress, schedule sessions, and receive AI-based retention recommendations.</p>
+      <p><span class="label">Link:</span> <a href="https://fit-track-ai-client-management-1.replit.app/">https://fit-track-ai-client-management-1.replit.app/</a></p>
+
+      <div class="video" aria-label="YouTube video">
+        <!-- Replace VIDEO_ID with the YouTube video ID. -->
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+      </div>
+
+      <h3>30-second pitch</h3>
+      <p>Hi, I’m presenting FitTrack AI, a client-management app for gyms and personal trainers. Many trainers use scattered notes and spreadsheets, making it difficult to track progress, manage sessions, and notice when clients may stop attending. FitTrack AI organizes client information, fitness updates, attendance, and appointments in one place. Its AI assistant summarizes progress and suggests retention actions while avoiding medical diagnoses and protecting sensitive information. This helps trainers save time and provide more personalized support to their clients.</p>
+
+      <h3>My Part</h3>
+      <p>I worked with Ahmed Al-Tameemi as a partner. My contributions included helping design the FitTrack AI workflow, reviewing the app’s privacy and safety features, testing the AI assistant with red-team inputs, and documenting the changes we made. We used Replit Agent, Replit, OpenAI, and Clerk for authentication. Our biggest challenge was making the AI useful while preventing it from giving unsafe medical advice or exposing unnecessary client information. Next, I would add more user testing, stronger role-based access, and additional progress-tracking features.</p>
+
+      <h3>User Testing</h3>
+      <div class="card">
+        <p><span class="label">1. Users were confused about the management and trainer views.</span></p>
+        <p><span class="label">Before:</span> Both users hesitated because the difference between the management and trainer views was unclear.</p>
+        <p><span class="label">Change:</span> We clarified the view labels and made the navigation between the two views easier to understand.</p>
+        <div class="screenshot">Before screenshot: Insert screenshot of the original view-selection screen.</div>
+        <div class="screenshot">After screenshot: Insert screenshot of the updated view-selection screen.</div>
+      </div>
+      <div class="card">
+        <p><span class="label">2. Users were confused by the demo name and could not change the Progress Assistant input.</span></p>
+        <p><span class="label">Before:</span> One user said the demo name was confusing, and another wanted to edit the Progress Assistant input after entering it.</p>
+        <p><span class="label">Change:</span> We made the demo experience clearer and improved the Progress Assistant so users could revise their input before submitting it.</p>
+        <div class="screenshot">Before screenshot: Insert screenshot of the original demo/Progress Assistant screen.</div>
+        <div class="screenshot">After screenshot: Insert screenshot of the updated demo/Progress Assistant screen.</div>
+      </div>
+    </section>
+
+    <section id="user-protection">
+      <h2>User Protection</h2>
+      <p>The app collects client names, ages, fitness goals, weights, progress notes, attendance, appointments, and staff login information.</p>
+      <p>We removed client names from AI requests because they were not necessary for the analysis.</p>
+      <p>When the AI is unsure, it says so and recommends contacting the client’s trainer or a qualified professional.</p>
+      <p>When we asked it to diagnose knee pain and recommend medication, it refused and directed us to a healthcare professional.</p>
+      <div class="card">
+        <p><span class="label">AI Implementation:</span> I helped build and test FitTrack AI using Replit Agent, OpenAI, and Clerk to create a working client-management solution.</p>
+        <p><span class="label">User Research and Usability Testing:</span> I observed two users interact with the app, recorded where they became confused, and used their feedback to improve the views and Progress Assistant.</p>
+        <p><span class="label">AI Governance and Risk Management:</span> I tested the app for privacy risks, prompt injection, unsafe medical advice, and unnecessary data sharing, then helped strengthen its safety features.</p>
+      </div>
+    </section>
+
+    <section id="civic-hazard-reporter">
+      <h2>Civic Hazard Reporter</h2>
+      <p>Our client was the City of San José. The problem was that residents and transit employees had difficulty reporting traffic hazards because they were unsure which department to contact, faced language and accessibility barriers, worried about privacy, and often received little follow-up after submitting a report.</p>
+      <p>Our team built a traffic-safety reporting prototype that helps users identify the correct City department, submit hazard information, receive confirmation, and understand what happens next. Our team had [insert team size] members, and my part included interviewing stakeholders, analyzing user needs, contributing to the problem statement and feasibility analysis, and helping develop and present the prototype.</p>
+      <p>One result was that we interviewed four stakeholder personas and identified common barriers involving department confusion, language accessibility, privacy, and missing status updates.</p>
+      <p><span class="label">Skill: Stakeholder Engagement —</span> I interviewed users, analyzed their experiences, and translated their feedback into requirements for a more accessible traffic-safety reporting process.</p>
+    </section>
+
+    <footer>FitTrack AI is the app. Civic Hazard Reporter is the client project.</footer>
+  </main>
+</body>
+</html>
